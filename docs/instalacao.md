@@ -16,7 +16,7 @@ Use o comando abaixo para visualizar a lista de módulos presentes na instalaç�
 
 ```bash
 $ python -m escriturador_sped
-Módulos disponíveis no Escriturador SPED (v1.4.2):
+Módulos disponíveis no Escriturador SPED (v1.5.0):
 * = Manual carregado por padrão
 
 [ecd]
