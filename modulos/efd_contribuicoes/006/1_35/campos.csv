@@ -935,7 +935,7 @@
 "F150","10","CST_COFINS","Código da Situação Tributária referente ao COFINS, conforme a Tabela indicada no item 4.3.4","N","002*","-","S"
 "F150","11","ALIQ_COFINS","Alíquota do COFINS","N","008","04","S"
 "F150","12","VL_CRED_ COFINS","Valor Mensal do Crédito Presumido Apurado para o Período - COFINS (06 x 11)","N","-","02","S"
-"F150","13","DESC_EST","Indicador de descrição do estoque, conforme tabela “Descrição do Estoque de Abertura da CBS”.","C","100","-","N"
+"F150","13","DESC_EST","Indicador de descrição do estoque, conforme tabela “Descrição do Estoque de Abertura da CBS”.","C","100","-","S"
 "F150","14","COD_CTA","Código da conta analítica contábil debitada/creditada","C","255","-","N"
 "F159","01","REG","Texto fixo contendo ""F159""","C","004","-","S"
 "F159","02","NUM_PROC","identificação do processo ou ato concessório. ","C","020","-","S"
